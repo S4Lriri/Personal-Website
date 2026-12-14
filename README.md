@@ -2,7 +2,7 @@
 
 Site web personnel réalisé dans le cadre de la **SAÉ 1.04 « Se présenter sur Internet »** du BUT Réseaux et Télécommunications (IUT de Béthune, Université d'Artois).
 
-🔗 **Voir le site en ligne : https://S4Lriri.github.io/Personal-Website/**
+🔗 **Voir le site en ligne : https://github.com/S4Lriri/Personal-Website/tree/main**
 
 ---
 ## Contenu du site
